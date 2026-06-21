@@ -1,7 +1,18 @@
 # Real-Time Collaborative Document Editor
 
 ### All teck-stack used
-#### LangChain4j, Embedding Model, RAG, React 19, Java 21, Websocket, Spring Security, WebSocket, STOMP, Redis Pub/Sub, CRDT, Elasticsearch
+- LangChain4j
+- Embedding Model
+- RAG
+- React 19
+- Java 21
+- Websocket
+- Spring Security
+- WebSocket
+- STOMP
+- Redis Pub/Sub
+- CRDT
+- Elasticsearch
 
 
 
